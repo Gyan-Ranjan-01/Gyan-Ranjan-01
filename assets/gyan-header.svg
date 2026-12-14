@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title">
+<title id="title">Gyan Ranjan — Computer vision, applied AI and full-stack development</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#090f20"/><stop offset="1" stop-color="#191941"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#57f3df" stop-opacity="0"/><stop offset=".32" stop-color="#57f3df"/><stop offset=".68" stop-color="#71aaff"/><stop offset="1" stop-color="#cc8cff"/></linearGradient>
+  <clipPath id="frame"><rect width="1000" height="230" rx="17"/></clipPath>
+  <style>
+  .line {animation: breathe 7s ease-in-out infinite alternate;transform-origin: 800px 115px}
+  @keyframes breathe {from {transform:translateY(-7px) rotate(-3deg)} to {transform:translateY(9px) rotate(4deg)}}
+  @media (prefers-reduced-motion:reduce){.line{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="230" fill="url(#bg)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.55">
+<path class="line" style="animation-delay:-0.00s" opacity="0.45" d="M520 118 C640 158 705 -135 811 95 S955 165 1060 38"/>
+<path class="line" style="animation-delay:-0.16s" opacity="0.50" d="M520 121 C640 161 705 -126 811 98 S955 159 1060 42"/>
+<path class="line" style="animation-delay:-0.32s" opacity="0.54" d="M520 124 C640 164 705 -117 811 101 S955 153 1060 46"/>
+<path class="line" style="animation-delay:-0.48s" opacity="0.59" d="M520 127 C640 167 705 -108 811 104 S955 147 1060 50"/>
+<path class="line" style="animation-delay:-0.64s" opacity="0.63" d="M520 130 C640 170 705 -99 811 107 S955 141 1060 54"/>
+<path class="line" style="animation-delay:-0.80s" opacity="0.67" d="M520 133 C640 173 705 -90 811 110 S955 135 1060 58"/>
+<path class="line" style="animation-delay:-0.96s" opacity="0.71" d="M520 136 C640 176 705 -81 811 113 S955 129 1060 62"/>
+<path class="line" style="animation-delay:-1.12s" opacity="0.75" d="M520 139 C640 179 705 -72 811 116 S955 123 1060 66"/>
+<path class="line" style="animation-delay:-1.28s" opacity="0.79" d="M520 142 C640 182 705 -63 811 119 S955 117 1060 70"/>
+<path class="line" style="animation-delay:-1.44s" opacity="0.82" d="M520 145 C640 185 705 -54 811 122 S955 111 1060 74"/>
+<path class="line" style="animation-delay:-1.60s" opacity="0.85" d="M520 148 C640 188 705 -45 811 125 S955 105 1060 78"/>
+<path class="line" style="animation-delay:-1.76s" opacity="0.88" d="M520 151 C640 191 705 -36 811 128 S955 99 1060 82"/>
+<path class="line" style="animation-delay:-1.92s" opacity="0.90" d="M520 154 C640 194 705 -27 811 131 S955 93 1060 86"/>
+<path class="line" style="animation-delay:-2.08s" opacity="0.92" d="M520 157 C640 197 705 -18 811 134 S955 87 1060 90"/>
+<path class="line" style="animation-delay:-2.24s" opacity="0.93" d="M520 160 C640 200 705 -9 811 137 S955 81 1060 94"/>
+<path class="line" style="animation-delay:-2.40s" opacity="0.94" d="M520 163 C640 203 705 0 811 140 S955 75 1060 98"/>
+<path class="line" style="animation-delay:-2.56s" opacity="0.95" d="M520 166 C640 206 705 9 811 143 S955 69 1060 102"/>
+<path class="line" style="animation-delay:-2.72s" opacity="0.95" d="M520 169 C640 209 705 18 811 146 S955 63 1060 106"/>
+<path class="line" style="animation-delay:-2.88s" opacity="0.95" d="M520 172 C640 212 705 27 811 149 S955 57 1060 110"/>
+<path class="line" style="animation-delay:-3.04s" opacity="0.94" d="M520 175 C640 215 705 36 811 152 S955 51 1060 114"/>
+<path class="line" style="animation-delay:-3.20s" opacity="0.93" d="M520 178 C640 218 705 45 811 155 S955 45 1060 118"/>
+<path class="line" style="animation-delay:-3.36s" opacity="0.92" d="M520 181 C640 221 705 54 811 158 S955 39 1060 122"/>
+<path class="line" style="animation-delay:-3.52s" opacity="0.90" d="M520 184 C640 224 705 63 811 161 S955 33 1060 126"/>
+<path class="line" style="animation-delay:-3.68s" opacity="0.88" d="M520 187 C640 227 705 72 811 164 S955 27 1060 130"/>
+<path class="line" style="animation-delay:-3.84s" opacity="0.85" d="M520 190 C640 230 705 81 811 167 S955 21 1060 134"/>
+<path class="line" style="animation-delay:-4.00s" opacity="0.82" d="M520 193 C640 233 705 90 811 170 S955 15 1060 138"/>
+<path class="line" style="animation-delay:-4.16s" opacity="0.79" d="M520 196 C640 236 705 99 811 173 S955 9 1060 142"/>
+<path class="line" style="animation-delay:-4.32s" opacity="0.75" d="M520 199 C640 239 705 108 811 176 S955 3 1060 146"/>
+<path class="line" style="animation-delay:-4.48s" opacity="0.71" d="M520 202 C640 242 705 117 811 179 S955 -3 1060 150"/>
+<path class="line" style="animation-delay:-4.64s" opacity="0.67" d="M520 205 C640 245 705 126 811 182 S955 -9 1060 154"/>
+<path class="line" style="animation-delay:-4.80s" opacity="0.63" d="M520 208 C640 248 705 135 811 185 S955 -15 1060 158"/>
+<path class="line" style="animation-delay:-4.96s" opacity="0.59" d="M520 211 C640 251 705 144 811 188 S955 -21 1060 162"/>
+<path class="line" style="animation-delay:-5.12s" opacity="0.54" d="M520 214 C640 254 705 153 811 191 S955 -27 1060 166"/>
+<path class="line" style="animation-delay:-5.28s" opacity="0.50" d="M520 217 C640 257 705 162 811 194 S955 -33 1060 170"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="48" y="44" width="56" height="5" rx="2.5" fill="#56edd7"/>
+<text x="44" y="128" font-size="76" font-weight="700" letter-spacing="-3" fill="#f6f9ff">Gyan Ranjan</text>
+<text x="48" y="177" font-size="22" fill="#c6dcf8">Computer vision · Applied AI · Full-stack development</text>
+</g></g></svg>
